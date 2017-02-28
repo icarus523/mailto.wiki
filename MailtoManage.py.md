@@ -1,5 +1,3 @@
-# MailtoManage.py
-
 A helper script for the main "mailto.py" script. This script's main purpose is to manage the email data JSON file utilising a GUI.  
 As of v0.6, this script now also includes authentication to user/password plus signing of the email_data.json file, therefore preventing unauthorised changes to the data file.   
 
