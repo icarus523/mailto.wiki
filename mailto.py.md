@@ -1,5 +1,3 @@
-# mailto.py
-
 This is a glorified python script to create mailto: HTML links that will allow you to create a new email, with correct to:/cc: and bcc: addresses based on a template. 
 
 The script utilises a JSON file to store Email Groups and specific Email Addresses to the most common emails sent by Technical Unit. 
